@@ -1,0 +1,16 @@
+{
+  "recommendations": [
+    "christian-kohler.path-intellisense",
+    "EditorConfig.EditorConfig",
+
+    "Vue.volar",
+    "antfu.vite",
+    "antfu.iconify",
+    "antfu.goto-alias",
+    "dbaeumer.vscode-eslint",
+    "csstools.postcss",
+    "lokalise.i18n-ally",
+    "streetsidesoftware.code-spell-checker",
+    "vitest.explorer"
+  ]
+}
