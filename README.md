@@ -10,6 +10,7 @@ I used an unnecessary store rather than keeping all state local to MetronomeView
 - services/audio/
 - src/components/Metronome/
 - views/MetronomeView.vue
+- store/metronomeStore.ts
 
 One potential concern is the use of setTimeout, which could be problematic on very slow devices? I’ve read about alternative approaches such as using AudioWorklet or ScriptProcessor callbacks, or even offloading timing logic to a worker thread? I’d be very interested in learning more about how you typically utilize the Web Audio API. That said, the current implementation has worked reliably across all of my testing.
 
